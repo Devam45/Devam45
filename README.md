@@ -178,4 +178,4 @@ I'm also an appointed reviewer for the same journal, with four peer reviews comp
 
 **B.Tech in Computer Engineering, Honours in Data Science.** K. J. Somaiya Institute of Technology, University of Mumbai, 2025. CGPA 9.46/10.
 
-**Certificates:** Google Cloud AI Builder Cup 2026 (participation), AWS Academy Cloud Foundations, Supervised Machine Learning and Neural Networks (DeepLearning.AI), Google AI Essentials.
+**Certificates:** Google Cloud AI Builder Cup 2026 (participation), AWS Academy Cloud Foundations, Supervised Machine Learning and Advanced Learning Algorithms (DeepLearning.AI), Google AI Essentials.
