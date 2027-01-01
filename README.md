@@ -121,7 +121,6 @@ I'm also an appointed reviewer for the same journal, with four peer reviews comp
 
 - **HR and IT assistant for enterprises.** A multi-agent system that routes each question to the right agent. I built the guardrails before and after the model, the limits on what an agent may do alone (risky actions wait for a person), and the tracing and dashboards. I also moved it from development to production on Azure.
 - **Claims assessment pipeline.** Five agents read photos and documents and work out a decision. I built it with two colleagues: my parts were the API base and the conversation, decision and notification agents, then storage, secrets and containers for the move to AWS.
-- **Client presentations.** I build early versions of new ideas, then present them to client CTOs and senior leaders.
 
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/work-approval-small.svg">
